@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Corner - Restaurant Menu</title>
+    
+    <style>
+        table th {
+            background-color: #d35400;
+            color: #ffffff;
+            font-size: 18px;
+            padding: 12px;
+            text-align: left;
+        }
+        
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background-color: #fdfbf7;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: auto;
+            background: #ffffff;
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 20px;
+        }
+
+        table td {
+            border: 1px solid #ddd;
+            padding: 10px;
+            font-size: 16px;
+        }
+
+        .restaurant-img {
+            width: 100%;
+            max-height: 250px;
+            object-fit: cover;
+            border-radius: 6px;
+            margin: 15px 0;
+        }
+
+        form {
+            background-color: #f9f9f9;
+            padding: 15px;
+            border-radius: 6px;
+            border: 1px solid #e0e0e0;
+        }
+
+        input[type="text"], input[type="email"], textarea {
+            width: 95%;
+            padding: 8px;
+            margin: 6px 0 12px 0;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+
+        button {
+            background-color: #27ae60;
+            color: white;
+            padding: 10px 18px;
+            border: none;
+            border-radius: 4px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h1 style="color: #c0392b; background-color: #fdebd0; font-size: 36px; padding: 15px; text-align: center; border-radius: 6px;">
+            Food Corner
+        </h1>
+        <p class="desc-para">
+            Welcome to Food Corner! Serving fresh, delicious, and pocket-friendly meals made with love and authentic flavours.
+        </p>
+    </header>
+
+    <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=800&q=80" alt="Food Corner Interior" class="restaurant-img">
+
+    <section>
+        <h2>Our Menu</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Item</th>
+                    <th>Category</th>
+                    <th>Price</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Pizza</td>
+                    <td>Main Course</td>
+                    <td>₹250</td>
+                </tr>
+                <tr>
+                    <td>Burger</td>
+                    <td>Fast Food</td>
+                    <td>₹150</td>
+                </tr>
+                <tr>
+                    <td>Pasta</td>
+                    <td>Main Course</td>
+                    <td>₹200</td>
+                </tr>
+                <tr>
+                    <td>Cold Coffee</td>
+                    <td>Beverage</td>
+                    <td>₹100</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section>
+        <h3>Today's Chef Specials</h3>
+        <ul>
+            <li>Paneer Tikka Wood-Fired Pizza</li>
+            <li>Crispy Peri-Peri Cheese Burger</li>
+            <li>Hazelnut Frappe Cold Coffee</li>
+        </ul>
+    </section>
+
+    <p class="visit-link">
+        Want to dine in with us? <a href="https://maps.google.com" target="_blank">Visit Us</a>
+    </p>
+
+    <hr>
+
+    <section>
+        <h3>Customer Feedback</h3>
+        <form>
+            <label for="name">Name:</label><br>
+            <input type="text" id="name" name="name" placeholder="Enter your name" required><br>
+
+            <label for="email">Email:</label><br>
+            <input type="email" id="email" name="email" placeholder="Enter your email" required><br>
+
+            <label>Rating:</label><br>
+            <input type="radio" id="r5" name="rating" value="5" required> <label for="r5">5 - Excellent</label>
+            <input type="radio" id="r4" name="rating" value="4"> <label for="r4">4 - Good</label>
+            <input type="radio" id="r3" name="rating" value="3"> <label for="r3">3 - Average</label>
+            <input type="radio" id="r2" name="rating" value="2"> <label for="r2">2 - Poor</label>
+            <input type="radio" id="r1" name="rating" value="1"> <label for="r1">1 - Very Poor</label>
+            <br><br>
+
+            <label for="feedback">Feedback:</label><br>
+            <textarea id="feedback" name="feedback" rows="4" placeholder="Write your feedback here..." required></textarea><br>
+
+            <button type="submit">Submit Feedback</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>© 2026 Food Corner | Open Daily: 10:00 AM – 11:00 PM</p>
+    </footer>
+</div>
+
+</body>
+</html>
